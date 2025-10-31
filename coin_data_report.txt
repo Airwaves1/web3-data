@@ -1,0 +1,179 @@
+币种数据报告
+生成时间: 2025/10/31 15:34:35
+================================================================================
+
+【合约持仓信息】
+================================================================================
+
+无持仓记录
+
+
+【新闻摘要】
+================================================================================
+
+【衍生品指标 - 全网合约持仓量(USDT计价，粗略聚合)】
+================================================================================
+[BTC] 总持仓量(估算): 2386382075.45
+  - OKX: 2386382075.45
+  价格基准: 109723.83 USDT
+[ETH] 总持仓量(估算): 2031502004.40
+  - OKX: 2031502004.40
+  价格基准: 3842.28 USDT
+[SOL] 总持仓量(估算): 530045792.98
+  - OKX: 530045792.98
+  价格基准: 186.06 USDT
+
+  1. 'HOPIUM' For Bitcoin Price Bulls [RSS] 2025/10/31 14:06:30
+     https://www.coindesk.com/markets/2025/10/31/hopium-for-bitcoin-bulls
+  2. Analysis: Coinbase's (COIN) Brian Armstrong Made Prediction Markets Look Dumb. Bill Ackman Made Them Look Real [RSS] 2025/10/31 13:44:23
+     https://www.coindesk.com/markets/2025/10/31/analysis-coinbase-s-coin-brian-armstrong-made-prediction-markets-look-dumb-bill-ackman-made-them-look-real
+  3. Dogecoin Slides 5.5% as $0.1940 Support Cracks on Volume Spike [RSS] 2025/10/31 13:22:00
+     https://www.coindesk.com/markets/2025/10/31/dogecoin-slides-5-5-as-usd0-1940-support-cracks-on-volume-spike
+  4. XRP Drops 5% to $2.47 as Bears Break Key Support Level [RSS] 2025/10/31 13:12:28
+     https://www.coindesk.com/markets/2025/10/31/xrp-drops-5-to-usd2-47-as-bears-break-key-support-level
+  5. Protect Bitcoin Exposure with Ether Shorts: Research Firm [RSS] 2025/10/31 11:12:28
+     https://www.coindesk.com/markets/2025/10/31/protect-bitcoin-exposure-with-ether-shorts-research-firm
+  6. Asia Morning Briefing: Bitcoin Trades at $109K as U.S. ETF Demand Fades and Powell’s Hawkish Tone Hits Risk Assets [RSS] 2025/10/31 10:06:19
+     https://www.coindesk.com/markets/2025/10/31/asia-morning-briefing-bitcoin-trades-at-usd109k-as-u-s-etf-demand-fades-and-powell-s-hawkish-tone-hits-risk-assets
+  7. AAVE Drops 8% Amid Crypto Weakness Despite RWA DeFi Momentum [RSS] 2025/10/31 05:19:19
+     https://www.coindesk.com/markets/2025/10/30/aave-drops-8-amid-crypto-weakness-despite-rwa-defi-momentum
+  8. Solana Tumbles 8%, Erasing All Year-Over-Year Gains as Spot ETF Debuts Fail to Boost Price [RSS] 2025/10/31 04:59:39
+     https://www.coindesk.com/markets/2025/10/30/solana-tumbles-8-erasing-all-year-over-year-gains-as-spot-etf-debuts-fail-to-boost-price
+  9. ETH Selloff Meets Late Bounce as Volume Climbs; Range Tightens as Risk Appetite Plunges [RSS] 2025/10/31 04:43:52
+     https://www.coindesk.com/markets/2025/10/30/eth-selloff-meets-late-bounce-as-volume-climbs-range-tightens-as-risk-appetite-plunges
+  10. Coinbase Tops Expectations as Transaction Revenue Hits $1B [RSS] 2025/10/31 04:28:08
+     https://www.coindesk.com/markets/2025/10/30/coinbase-tops-expectations-as-transaction-revenue-hits-usd1b
+
+
+
+【市场数据】
+================================================================================
+
+[BTC]
+--------------------------------------------------------------------------------
+当前价格: 109723.83 USDT
+24h最高: 111358.53 USDT
+24h最低: 106306.83 USDT
+24h涨跌: -1597.59 (-1.44%)
+24h成交量: 9.75 BTC
+
+技术指标:
+  MACD: DIF=-96.0704, DEA=-423.3952, Histogram=654.6496
+  RSI(14): 46.79
+  布林带: 上=110459.95, 中=108467.23, 下=106474.51
+
+最近K线 (最近10根):
+  1. 开=110181.15, 高=110181.15, 低=109702.22, 收=109829.79, 量=0.01
+  2. 开=109698.11, 高=109974.60, 低=109571.45, 收=109860.09, 量=0.01
+  3. 开=109856.43, 高=109860.23, 低=109500.00, 收=109723.83, 量=0.07
+
+订单簿 (前10档):
+  卖单 (Ask):
+    1. 价格: 109843.86 USDT, 数量: 0.0103
+    2. 价格: 109843.87 USDT, 数量: 0.8128
+    3. 价格: 109843.88 USDT, 数量: 0.0908
+    4. 价格: 109843.90 USDT, 数量: 0.0176
+    5. 价格: 109843.93 USDT, 数量: 0.0089
+    6. 价格: 109843.97 USDT, 数量: 0.0005
+    7. 价格: 109844.05 USDT, 数量: 0.0149
+    8. 价格: 109844.08 USDT, 数量: 0.0038
+    9. 价格: 109848.80 USDT, 数量: 0.4756
+    10. 价格: 109860.47 USDT, 数量: 0.0000
+  买单 (Bid):
+    1. 价格: 109478.62 USDT, 数量: 1.0731
+    2. 价格: 109478.60 USDT, 数量: 0.1001
+    3. 价格: 109478.59 USDT, 数量: 0.1406
+    4. 价格: 109478.52 USDT, 数量: 0.0010
+    5. 价格: 109478.51 USDT, 数量: 0.0052
+    6. 价格: 109478.42 USDT, 数量: 0.0072
+    7. 价格: 109477.66 USDT, 数量: 0.0047
+    8. 价格: 109477.53 USDT, 数量: 0.0162
+    9. 价格: 109477.24 USDT, 数量: 0.0149
+    10. 价格: 109471.59 USDT, 数量: 1.1166
+
+
+[ETH]
+--------------------------------------------------------------------------------
+当前价格: 3842.28 USDT
+24h最高: 3942.58 USDT
+24h最低: 3682.12 USDT
+24h涨跌: -100.07 (-2.54%)
+24h成交量: 260.97 ETH
+
+技术指标:
+  MACD: DIF=-11.9196, DEA=-25.2767, Histogram=26.7141
+  RSI(14): 44.76
+  布林带: 上=3888.70, 中=3798.54, 下=3708.39
+
+最近K线 (最近10根):
+  1. 开=3862.33, 高=3864.18, 低=3848.68, 收=3851.28, 量=0.26
+  2. 开=3846.99, 高=3846.99, 低=3825.00, 收=3826.77, 量=0.26
+  3. 开=3835.81, 高=3844.33, 低=3819.63, 收=3842.28, 量=0.11
+
+订单簿 (前10档):
+  卖单 (Ask):
+    1. 价格: 3847.15 USDT, 数量: 21.8390
+    2. 价格: 3847.16 USDT, 数量: 0.0113
+    3. 价格: 3847.17 USDT, 数量: 0.0233
+    4. 价格: 3847.19 USDT, 数量: 0.0404
+    5. 价格: 3847.21 USDT, 数量: 0.3818
+    6. 价格: 3847.24 USDT, 数量: 0.8034
+    7. 价格: 3847.59 USDT, 数量: 0.8015
+    8. 价格: 3847.60 USDT, 数量: 2.0166
+    9. 价格: 3847.63 USDT, 数量: 0.0017
+    10. 价格: 3848.68 USDT, 数量: 0.0024
+  买单 (Bid):
+    1. 价格: 3836.34 USDT, 数量: 0.0081
+    2. 价格: 3836.33 USDT, 数量: 6.7518
+    3. 价格: 3836.32 USDT, 数量: 1.2852
+    4. 价格: 3836.29 USDT, 数量: 0.9908
+    5. 价格: 3836.27 USDT, 数量: 0.1445
+    6. 价格: 3828.63 USDT, 数量: 0.9238
+    7. 价格: 3828.62 USDT, 数量: 1.5517
+    8. 价格: 3826.70 USDT, 数量: 1.5418
+    9. 价格: 3825.00 USDT, 数量: 0.0024
+    10. 价格: 3824.79 USDT, 数量: 1.5372
+
+
+[SOL]
+--------------------------------------------------------------------------------
+当前价格: 186.06 USDT
+24h最高: 196.12 USDT
+24h最低: 178.69 USDT
+24h涨跌: -9.62 (-4.92%)
+24h成交量: 9625.49 SOL
+
+技术指标:
+  MACD: DIF=-1.5380, DEA=-2.1800, Histogram=1.2840
+  RSI(14): 38.61
+  布林带: 上=188.96, 中=184.72, 下=180.48
+
+最近K线 (最近10根):
+  1. 开=186.91, 高=187.03, 低=185.54, 收=185.84, 量=1492.28
+  2. 开=185.92, 高=186.32, 低=185.21, 收=185.49, 量=22.05
+  3. 开=185.83, 高=186.20, 低=185.83, 收=186.06, 量=4.32
+
+订单簿 (前10档):
+  卖单 (Ask):
+    1. 价格: 186.19 USDT, 数量: 1.3090
+    2. 价格: 186.20 USDT, 数量: 147.0920
+    3. 价格: 186.22 USDT, 数量: 0.5410
+    4. 价格: 186.39 USDT, 数量: 9.6780
+    5. 价格: 186.42 USDT, 数量: 16.0140
+    6. 价格: 186.48 USDT, 数量: 0.8340
+    7. 价格: 186.50 USDT, 数量: 0.1290
+    8. 价格: 186.64 USDT, 数量: 15.9700
+    9. 价格: 186.85 USDT, 数量: 24.2470
+    10. 价格: 186.86 USDT, 数量: 0.1470
+  买单 (Bid):
+    1. 价格: 186.00 USDT, 数量: 4.0240
+    2. 价格: 185.93 USDT, 数量: 5.0720
+    3. 价格: 185.84 USDT, 数量: 436.3660
+    4. 价格: 185.83 USDT, 数量: 52.3680
+    5. 价格: 185.82 USDT, 数量: 9.6260
+    6. 价格: 185.81 USDT, 数量: 0.1990
+    7. 价格: 185.24 USDT, 数量: 10.4430
+    8. 价格: 185.23 USDT, 数量: 6.6710
+    9. 价格: 185.21 USDT, 数量: 15.4570
+    10. 价格: 185.16 USDT, 数量: 15.6850
+
